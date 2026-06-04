@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
+  <meta name="theme-color" content="#0a0a0a" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+  <meta name="apple-mobile-web-app-title" content="PowerUp Baseball" />
+  <link rel="apple-touch-icon" href="icons/icon-192.png" />
+  <link rel="manifest" href="manifest.json" />
+  <link rel="stylesheet" href="css/app.css" />
+  <title>PowerUp Baseball</title>
+</head>
+<body class="theme-dark">
+  <div id="app">
+    <div id="screen-container"></div>
+    <nav id="bottom-nav">
+      <a href="#dashboard" class="nav-item" data-screen="dashboard">
+        <span class="nav-icon">🏠</span>
+        <span class="nav-label">Home</span>
+      </a>
+      <a href="#log-metrics" class="nav-item" data-screen="log-metrics">
+        <span class="nav-icon">📊</span>
+        <span class="nav-label">Metrics</span>
+      </a>
+      <a href="#history" class="nav-item" data-screen="history">
+        <span class="nav-icon">📋</span>
+        <span class="nav-label">History</span>
+      </a>
+      <a href="#manage" class="nav-item" data-screen="manage">
+        <span class="nav-icon">⚙️</span>
+        <span class="nav-label">Manage</span>
+      </a>
+    </nav>
+  </div>
+  <div id="confetti-container"></div>
+  <div id="toast-container"></div>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,18 @@
+{
+  "name": "PowerUp Baseball",
+  "short_name": "PowerUp",
+  "description": "Youth baseball power development tracker",
+  "start_url": "/MJG-Batting-Improvement-App/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "theme_color": "#0a0a0a",
+  "background_color": "#0a0a0a",
+  "icons": [
+    {
+      "src": "icons/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
